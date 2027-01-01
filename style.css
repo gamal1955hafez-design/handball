@@ -21,6 +21,7 @@
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
+html,body{overflow-x:hidden;max-width:100%}
 body{
   margin:0;
   background:var(--cream);
@@ -343,6 +344,7 @@ table.tbl td:first-child{font-family:'Cairo',sans-serif;font-weight:700;color:va
   .nav{margin-inline-start:0;width:100%;overflow:auto;flex-wrap:nowrap}
 }
 @media (max-width:560px){
+  .site-head .wrap{overflow:hidden}
   .g3,.g4,.g2{grid-template-columns:1fr}
   .skill-row{grid-template-columns:auto 1fr;gap:12px}
   .skill-row .act{grid-column:2}
