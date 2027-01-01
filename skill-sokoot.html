@@ -1,0 +1,236 @@
+<!doctype html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>التصويب بالسقوط — منصة كرة اليد التعليمية</title>
+<meta name="description" content="التصويب بالسقوط الأمامي والجانبي في كرة اليد بمراحل البنتاجرام الخمس.">
+<link rel="stylesheet" href="style.css">
+<style>
+.deck{position:relative;background:#0A1B33;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);margin-top:18px}
+.deck-stage{position:relative;aspect-ratio:16/9;min-height:280px}
+.deck-slide{position:absolute;inset:0;display:flex;align-items:center;gap:22px;padding:clamp(18px,3.2vw,40px);opacity:0;transition:opacity .5s ease;pointer-events:none}
+.deck-slide.on{opacity:1;pointer-events:auto}
+.deck-text{flex:1 1 55%;min-width:0}
+.deck-text h4{font-family:Cairo,sans-serif;font-weight:800;color:#fff;font-size:clamp(16px,2.4vw,26px);line-height:1.7;margin:0}
+.deck-sub{color:#C9D4E2;font-size:clamp(12px,1.5vw,15px);margin-top:10px;font-family:Cairo,sans-serif}
+.deck-media{flex:0 0 40%;height:78%;background:#fff;border-radius:14px;display:flex;align-items:center;justify-content:center;overflow:hidden;border:2px solid rgba(200,162,74,.45)}
+.deck-media img{width:100%;height:100%;object-fit:contain;padding:8px}
+.deck-media.photo img{object-fit:cover;padding:0}
+.deck-slide.title-slide{flex-direction:column;justify-content:center;text-align:center;gap:8px}
+.deck-slide.title-slide .deck-text{flex:0 0 auto}
+.deck-bar{display:flex;align-items:center;gap:10px;padding:12px 16px;background:rgba(255,255,255,.05);border-top:1px solid rgba(255,255,255,.08);flex-wrap:wrap}
+.deck-btn{font-family:Cairo,sans-serif;font-weight:700;font-size:14px;background:var(--gold);color:#14212F;border:none;border-radius:10px;padding:9px 16px;cursor:pointer}
+.deck-btn.ghost{background:rgba(255,255,255,.12);color:#fff;padding:9px 14px;font-size:16px}
+.deck-count{font-family:Cairo,sans-serif;font-weight:700;color:#E4CE95;font-size:13px;min-width:64px;text-align:center}
+.deck-progress{flex:1;min-width:80px;height:5px;background:rgba(255,255,255,.14);border-radius:99px;overflow:hidden}
+.deck-progress i{display:block;height:100%;width:0;background:var(--gold);transition:width .4s linear}
+.deck-note{color:#8FA0B6;font-size:12.5px;padding:0 16px 12px;background:rgba(255,255,255,.05)}
+@media (max-width:640px){
+  .deck-stage{aspect-ratio:auto;min-height:330px}
+  .deck-slide{position:relative;display:none;flex-direction:column;padding:18px}
+  .deck-slide.on{display:flex}
+  .deck-media{flex:0 0 auto;width:100%;height:190px}
+  .deck-text h4{font-size:17px}
+}
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
+        <polygon points="20,3 36,15 30,34 10,34 4,15" fill="none" stroke="#0A1B33" stroke-width="2.5"/>
+        <polyline points="20,3 30,34 4,15 36,15 10,34 20,3" fill="none" stroke="#C8A24A" stroke-width="1.6"/>
+      </svg>
+      <span>منصة كرة اليد التعليمية<small>استراتيجية البنتاجرام — جامعة طنطا</small></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="strategy.html">الاستراتيجية</a>
+      <a href="skills.html" aria-current="page">المهارات</a>
+      <a href="laws.html">قانون اللعبة</a>
+      <a href="quiz.html">الاختبار</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">الرئيسية</a> / <a href="skills.html">المهارات</a> / التصويب بالسقوط</div>
+    <span class="kicker">المهارة ٧ من ١٤ — المهارات الهجومية</span>
+    <h1>التصويب بالسقوط</h1>
+    <p>التصويب بالسقوط يُؤدى في اللحظة التي يفقد فيها الجسم توازنه مع بقاء ملامسته للأرض، وله صورتان: سقوط أمامي وسقوط جانبي. الصفحة تشرح الصورتين بمراحلهما وبأخطائهما الشائعة، بمراحل البنتاجرام الخمس.</p>
+    <div class="chips" style="margin-top:22px">
+      <a class="chip" href="#s1"><b>١</b> المعرفة</a>
+      <a class="chip" href="#s2"><b>٢</b> التخطيط</a>
+      <a class="chip" href="#s3"><b>٣</b> اتخاذ القرار</a>
+      <a class="chip" href="#s4"><b>٤</b> التطبيق</a>
+      <a class="chip" href="#s5"><b>٥</b> التقويم</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap-narrow">
+<div class="tech-block" id="s1">
+      <span class="kicker">المرحلة ١ — المعرفة</span>
+      <h3 style="margin-top:6px">ما هو التصويب بالسقوط؟</h3>
+      <p style="color:var(--muted);font-size:15.5px">التصويب بالسقوط يحقق رغبة الشجاعة الكامنة في نفوس اللاعبات، ويقبلن على تعلّمه بحماس لأنه يُظهر شجاعة الأداء. ويتحقق التصويب بالسقوط خلال المرحلة التي يفقد فيها الجسم توازنه مع الإبقاء على ملامسة الأرض، سواء بقدم واحدة أو بكلتيهما. وينقسم إلى تصويب بالسقوط الأمامي وتصويب بالسقوط الجانبي.</p>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:20px 0 8px">أهمية المهارة</h4>
+      <div class="point"><span class="dot"></span><p>يُستفاد به كثيرًا عند حدود منطقة المرمى، وعند أداء الرمية الجزائية (رمية الـ ٧ أمتار).</p></div><div class="point"><span class="dot"></span><p>يتميز بسرعة الأداء، فيسبق استجابة حارس المرمى والمدافعة.</p></div><div class="point"><span class="dot"></span><p>السقوط الجانبي يحقق مفاجأة حارس المرمى، ويُبعّد المدافعة عن استخدام يديها بالوصول إلى مستوى منخفض.</p></div><div class="point"><span class="dot"></span><p>من المهارات التي تُقبل عليها الطالبات بحماس، فتصلح لبناء الثقة والشجاعة في الأداء.</p></div>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:20px 0 8px">مواضع استخدامها في اللعب</h4>
+      <div class="point"><span class="dot"></span><p>تصويب أمامي من على حدود منطقة المرمى أو في الرمية الجزائية.</p></div><div class="point"><span class="dot"></span><p>تصويب جانبي من خارج خط الرمية الحرة (٩ أمتار) في أكثر حالات استخدامه.</p></div><div class="point"><span class="dot"></span><p>تصويب جانبي لتخطي مدافعة تغلق الاتجاه الأمامي وتحسين زاوية التصويب.</p></div>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:20px 0 8px">الأسئلة الجوهرية</h4>
+      <div class="point"><span class="dot"></span><p>هل الموقف يسمح بسقوط أمامي أم أن السقوط الجانبي هو الأنسب؟</p></div><div class="point"><span class="dot"></span><p>هل أسقط جسمي أولًا ثم أصوّب، أم أصوّب قبل إتمام السقوط؟</p></div><div class="point"><span class="dot"></span><p>أي يد ترتكز على الأرض أولًا؟</p></div>
+    </div><div class="tech-block" id="s2"><span class="kicker">المرحلة ٢ — التخطيط</span><h3 style="margin-top:6px">خطوات الأداء الفني بالترتيب</h3><p style="color:var(--muted);font-size:15.5px">التصويب بالسقوط يمر بأربع مراحل: الارتكاز والاستعداد، ثم بدء السقوط مع سحب الكتف، ثم التصويب أثناء السقوط، ثم الارتكاز على اليد واستعادة التوازن.</p><div class="tech-block">
+      <h3>أ) السقوط الأمامي <span class="tag">الأداء الفني</span></h3>
+      <p style="color:var(--muted);font-size:15.5px">يتحقق التصويب بالسقوط الأمامي بسقوط الجسم في اتجاه المرمى، ويكثر الاستفادة به عند حدود منطقة المرمى وكذلك في أداء الرمية الجزائية، ويتميز بسرعة الأداء.</p>
+      <ol class="steps"><li><b>الارتكاز:</b> ترتكز اللاعبة على كلتا القدمين متباعدتين، أو على قدم واحدة حسب أسلوبها وظروف الأداء.</li><li><b>الاستعداد:</b> حمل الكرة باليدين أمام الجسم وناحية الذراع الرامية، وتوجيه النظر في اتجاه المرمى.</li><li><b>بدء السقوط:</b> تبدأ حركة السقوط بثني الركبتين، وفي الوقت نفسه يتحرك كتف الذراع الرامية للخلف تمهيدًا للتصويب.</li><li><b>التصويب:</b> يسقط الجسم للأمام، ويتم التصويب أثناء السقوط من مستوى الرأس.</li><li><b>الارتكاز بعد السقوط:</b> يرتكز الجسم على اليد العكسية لليد المصوبة، وبعدها مباشرة وبعد خروج الكرة توضع اليد الأخرى.</li></ol>
+    </div><div class="tech-block">
+      <h3>ب) السقوط الجانبي <span class="tag">التصويب من خارج ٩ أمتار</span></h3>
+      <p style="color:var(--muted);font-size:15.5px">يتم التصويب بالسقوط الجانبي خلال سقوط الجسم إلى الجانب في مستوى موازٍ لمستوى تواجد المرمى، ويكون التصويب بتوجيه الكرة تجاه المرمى. ويُستخدم من خارج خط الرمية الحرة (٩ أمتار) في أكثر حالات استخدامه.</p>
+      <ol class="steps"><li><b>الاقتراب:</b> اقتراب للأمام في اتجاه المدافعة.</li><li><b>الارتكاز:</b> ترتكز القدم العكسية لليد المصوبة جانبًا؛ فاللاعبة اليمنى ترتكز قدمها اليسرى جانبًا يسارًا ويمين المنافسة.</li><li><b>الإعداد:</b> سحب كتف الذراع المصوبة للخلف والجانب بقوة حتى يشير محور الكتف تجاه المرمى، مع ثني الجذع جانبًا وخلفًا.</li><li><b>السقوط:</b> تبدأ في اللحظة نفسها حركة السقوط للجانب، والظهر موازٍ للأرض بقدر الإمكان.</li><li><b>التصويب:</b> يلفّ الجذع بسرعة تجاه المرمى وتُصوّب الكرة من فوق الرأس، وتُترك الكرة بدوران مفصل اليد الذي يحدد ارتفاع الكرة واتجاهها.</li><li><b>الارتكاز:</b> يرتكز الجسم بعد السقوط على اليد العكسية لليد المصوبة أولًا، وبعدها مباشرة وبعد خروج الكرة توضع اليد الأخرى على الأرض.</li></ol>
+    </div><div class="tech-block">
+      <h3>ما يحققه السقوط الجانبي <span class="tag">لماذا نتعلمه؟</span></h3>
+      <p style="color:var(--muted);font-size:15.5px">للسقوط الجانبي مزايا واضحة في المواقف التي تُغلق فيها المدافعة الاتجاه الأمامي.</p>
+      <ol class="steps"><li>مفاجأة حارس المرمى.</li><li>الابتعاد عن استخدام المدافعة ليديها بالوصول إلى مستوى منخفض.</li><li>تخطي المدافعة للاتجاه الجانبي.</li><li>تحسين زاوية التصويب.</li></ol>
+    </div></div><div class="tech-block" id="s3">
+      <span class="kicker">المرحلة ٣ — اتخاذ القرار</span>
+      <h3 style="margin-top:6px">سقوط أمامي أم سقوط جانبي؟</h3>
+      <p style="color:var(--muted);font-size:15.5px">القرار يعتمد على مكان اللاعبة بالنسبة لمنطقة المرمى، وعلى وضع المدافعة ويديها، وعلى حاجة الموقف إلى المفاجأة.</p>
+      <table class="tbl" style="margin-top:16px">
+        <thead><tr><th>الموقف</th><th>القرار</th><th>السبب</th></tr></thead>
+        <tbody>
+          <tr><td>على حدود منطقة المرمى أو في الرمية الجزائية</td><td>سقوط أمامي</td><td>سقوط الجسم في اتجاه المرمى وسرعة الأداء.</td></tr>
+          <tr><td>خارج خط الرمية الحرة (٩ أمتار) والمدافعة تغلق الأمام</td><td>سقوط جانبي</td><td>تخطي المدافعة للاتجاه الجانبي وتحسين زاوية التصويب.</td></tr>
+          <tr><td>المدافعة ترفع يديها وتنزل لمستوى منخفض</td><td>سقوط جانبي</td><td>الابتعاد عن يدي المدافعة بالوصول إلى مستوى منخفض.</td></tr>
+        </tbody>
+      </table>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:24px 0 8px">قرارات في الموقف</h4>
+      <div class="point"><span class="dot"></span><p>لا تصوّبي قبل أداء حركة السقوط: التصويب يحدث أثناء السقوط لا قبله.</p></div><div class="point"><span class="dot"></span><p>الظهر موازٍ للأرض بقدر الإمكان في السقوط الجانبي.</p></div><div class="point"><span class="dot"></span><p>اليد العكسية لليد المصوبة هي التي ترتكز أولًا في الصورتين.</p></div>
+    </div><div class="tech-block" id="s4">
+      <span class="kicker">المرحلة ٤ — التطبيق</span>
+      <h3 style="margin-top:6px">الفيديو ثم التدريبات</h3>
+      <p style="color:var(--muted);font-size:15.5px">شرائح مصوّرة تشرح المهارة جملة بجملة: رسومات لمراحل الأداء، ولقطات حقيقية من المباريات. العرض بدون صوت.</p>
+      <div class="deck" id="deck">
+        <div class="deck-stage"><div class="deck-slide title-slide"><div class="deck-text"><h4>التصويب بالسقوط</h4><p class="deck-sub">كرة اليد — السقوط الأمامي والجانبي</p></div></div><div class="deck-slide"><div class="deck-text"><h4>التصويب بالسقوط يُؤدى في اللحظة التي يفقد فيها الجسم توازنه.</h4></div><div class="deck-media photo"><img src="ph-keeper.jpg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>في الصورتين: اليد العكسية لليد المصوبة ترتكز أولًا على الأرض.</h4></div><div class="deck-media"><img src="d-dive.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>السقوط الأمامي: سقوط الجسم في اتجاه المرمى.</h4></div><div class="deck-media"><img src="d-court.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>يُستفاد به عند حدود منطقة المرمى وفي الرمية الجزائية.</h4></div><div class="deck-media photo"><img src="ph-court.jpg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>الارتكاز على القدمين متباعدتين أو على قدم واحدة.</h4></div><div class="deck-media"><img src="d-stance.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>ثني الركبتين، وسحب كتف الذراع الرامية للخلف في الوقت نفسه.</h4></div><div class="deck-media"><img src="d-shoot.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>التصويب أثناء السقوط من مستوى الرأس، ثم الارتكاز على اليد العكسية.</h4></div><div class="deck-media"><img src="d-dive.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>السقوط الجانبي: الجسم يسقط للجانب والظهر موازٍ للأرض.</h4></div><div class="deck-media"><img src="d-dive.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>من خارج خط الرمية الحرة (٩ أمتار) في أكثر حالات استخدامه.</h4></div><div class="deck-media photo"><img src="ph-defence.jpg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>الكرة تُترك بدوران مفصل اليد، والجذع يلفّ بسرعة تجاه المرمى.</h4></div><div class="deck-media"><img src="d-arm.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>أخطاء شائعة: التصويب قبل السقوط، وعدم فرد الركبتين، وعدم إتمام السقوط.</h4></div><div class="deck-media"><img src="d-errors.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>تدريب: سقوط أمامي على مرمى خالٍ، ثم جانبي بعد اقتراب في اتجاه المدافعة.</h4></div><div class="deck-media"><img src="d-pair.svg" alt=""></div></div><div class="deck-slide title-slide"><div class="deck-text"><h4>جرّبي الاختبار الإلكتروني وقيمي نفسك.</h4><p class="deck-sub">منصة كرة اليد التعليمية — استراتيجية البنتاجرام</p></div></div></div>
+        <div class="deck-bar">
+          <button class="deck-btn" id="deckToggle" type="button">⏸ إيقاف</button>
+          <button class="deck-btn ghost" id="deckPrev" type="button" aria-label="السابق">›</button>
+          <span class="deck-count" id="deckCount">١ / ١</span>
+          <button class="deck-btn ghost" id="deckNext" type="button" aria-label="التالي">‹</button>
+          <div class="deck-progress"><i id="deckBar"></i></div>
+        </div>
+        <div class="deck-note">عرض الشرائح — النسخة الصوتية قريبًا</div>
+      </div>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:26px 0 8px">الخطوات التعليمية</h4>
+      <div class="learn-step"><span class="n">١</span><div><h4>العرض والنماذج</h4><div class="goal">الهدف: صورة ذهنية صحيحة</div><p>عرض أكثر من نموذج للمهارة كوحدة واحدة عدة مرات (أربع مرات على الأقل) من أكثر من اتجاه: بالمواجهة وبالجانب، ثم التأكيد على الصعوبات الرئيسية.</p></div></div>
+      <div class="learn-step"><span class="n">٢</span><div><h4>الشرح اللفظي الموجز</h4><div class="goal">الهدف: فهم أهم النقاط</div><p>شرح موجز ودقيق على أهم النقاط فقط، مع بيان أهمية المهارة ومتى تُستخدم في المباريات، وربط الشرح بالعرض.</p></div></div>
+      <div class="learn-step"><span class="n">٣</span><div><h4>من الثبات إلى الحركة</h4><div class="goal">الهدف: تدرج في الصعوبة</div><p>التدريب بالعدد من الثبات، ثم من الحركة الخفيفة، ثم زيادة سرعة الأداء، مع مراعاة الفروق الفردية وتقسيم المتكافئات في مجموعات.</p></div></div>
+      <div class="learn-step"><span class="n">٤</span><div><h4>المسابقات الصغيرة</h4><div class="goal">الهدف: التطبيق تحت ضغط</div><p>مسابقات بشروط واضحة ومتدرجة: منافسة سلبية، ثم إيجابية، ثم الأداء تحت تأثير عنصر بدني.</p></div></div>
+      <div class="learn-step"><span class="n">٥</span><div><h4>الملاحظة وتصحيح الأخطاء</h4><div class="goal">الهدف: تصحيح فوري دون تثبيت الخطأ</div><p>ملاحظة المعلمة وتوجيه الطالبات، ثم المشاهدة الإيجابية بين الطالبات. يُصحَّح الخطأ أولًا بأول: الأكبر أولًا ثم الأقل، والقدمان أولًا، وعدم تكرار أو تصوير الأداء الخاطئ.</p></div></div>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:26px 0 8px">تدريبات عملية</h4>
+      <ol class="steps"><li>سقوط أمامي من الثبات على مرمى خالٍ، مع التركيز على الارتكاز على اليد العكسية.</li><li>سقوط أمامي من على حدود منطقة المرمى، ثم من نقطة الرمية الجزائية.</li><li>سقوط جانبي بعد اقتراب في اتجاه مدافعة ثابتة لا ترفع يديها.</li><li>سقوط جانبي من خارج خط الرمية الحرة (٩ أمتار) على مرمى فيه حارس.</li><li>تصويب بالسقوط في ظروف مشابهة للمباراة مع تغيير مكان المدافعة.</li></ol>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:26px 0 8px">الأخطاء الشائعة</h4>
+      <table class="tbl err-table">
+        <thead><tr><th>الخطأ</th><th>التصحيح</th></tr></thead>
+        <tbody><tr><td>التصويب قبل أداء حركة السقوط</td><td>السقوط أولًا، والتصويب أثناء السقوط من مستوى الرأس.</td></tr>
+          <tr><td>عدم فرد الركبتين أو ركبة قدم الارتكاز فتلامسان الأرض</td><td>فرد الركبتين لإتمام السقوط على اليد لا على الركبة.</td></tr>
+          <tr><td>الهبوط في وضع الانبطاح المائل دون إتمام السقوط على الأرض</td><td>إتمام السقوط والارتكاز على اليد العكسية ثم الأخرى.</td></tr>
+          <tr><td>أداء التصويب مع ملاصقة المصوبة للمدافعة</td><td>الاقتراب في اتجاه المدافعة مع مسافة تسمح بالسقوط الجانبي.</td></tr>
+          <tr><td>رفع الذراع عليًا بدرجة كبيرة، أي عدم سحب الكرة خلف الرأس</td><td>سحب الكرة خلف الرأس في الحركة الإعدادية.</td></tr>
+          <tr><td>التصويب بصورة مبكرة</td><td>ترك الكرة في اللحظة المناسبة أثناء السقوط.</td></tr>
+          <tr><td>سحب كتف الذراع المصوبة للخلف قليلًا</td><td>سحب الكتف للخلف والجانب بقوة حتى يشير محور الكتف تجاه المرمى.</td></tr>
+          <tr><td>عدم سقوط الجسم موازيًا للمرمى بعد الحركة الإعدادية</td><td>الظهر موازٍ للأرض بقدر الإمكان أثناء السقوط الجانبي.</td></tr></tbody>
+      </table>
+    </div><div class="tech-block" id="s5">
+      <span class="kicker">المرحلة ٥ — التقويم</span>
+      <h3 style="margin-top:6px">قيمي نفسك</h3>
+      <p style="color:var(--muted);font-size:15.5px">بطاقة ملاحظة للأداء العملي تملأها الطالبة لنفسها أو تملأها زميلتها، ثم اختبار إلكتروني للمعرفة.</p>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:22px 0 8px">بطاقة ملاحظة الأداء</h4>
+      <table class="tbl">
+        <thead><tr><th>المعيار</th><th>أدّته صحيحًا</th><th>أدّته بمساعدة</th><th>لم تؤدّه</th></tr></thead>
+        <tbody><tr><td>الارتكاز على القدمين متباعدتين أو على قدم واحدة</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>حمل الكرة أمام الجسم وناحية الذراع الرامية</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>ثني الركبتين لبدء السقوط</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>سحب كتف الذراع الرامية للخلف</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>التصويب أثناء السقوط من مستوى الرأس</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>الارتكاز على اليد العكسية أولًا</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>وضع اليد الأخرى بعد خروج الكرة</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>الظهر موازٍ للأرض في السقوط الجانبي</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>ترك الكرة بدوران مفصل اليد</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>اختيار نوع السقوط حسب مكان المدافعة</td><td>☐</td><td>☐</td><td>☐</td></tr></tbody>
+      </table>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:26px 0 8px">أسئلة سريعة</h4>
+      <div class="qq" data-ex="يتحقق التصويب بالسقوط خلال المرحلة التي يفقد فيها الجسم توازنه مع الإبقاء على ملامسة الأرض.">
+        <p>١. التصويب بالسقوط يتحقق خلال المرحلة التي:</p>
+        <div class="opts"><button class="opt" data-ok="1">يفقد فيها الجسم توازنه مع ملامسة الأرض</button><button class="opt" data-ok="0">يقف فيها الجسم ساكنًا</button><button class="opt" data-ok="0">يقفز فيها لأعلى</button><button class="opt" data-ok="0">يجري فيها للخلف</button></div>
+        <div class="fb"></div>
+      </div>
+      <div class="qq" data-ex="يُستخدم السقوط الجانبي من خارج خط الرمية الحرة (٩ أمتار) في أكثر حالات استخدامه.">
+        <p>٢. أكثر حالات استخدام السقوط الجانبي من:</p>
+        <div class="opts"><button class="opt" data-ok="0">داخل منطقة المرمى</button><button class="opt" data-ok="1">خارج خط الرمية الحرة (٩ أمتار)</button><button class="opt" data-ok="0">من دائرة المنتصف</button><button class="opt" data-ok="0">من خط المرمى</button></div>
+        <div class="fb"></div>
+      </div>
+      <div class="qq" data-ex="يرتكز الجسم بعد السقوط على اليد العكسية لليد المصوبة أولًا، ثم توضع اليد الأخرى بعد خروج الكرة.">
+        <p>٣. بعد السقوط يرتكز الجسم على:</p>
+        <div class="opts"><button class="opt" data-ok="1">اليد العكسية لليد المصوبة</button><button class="opt" data-ok="0">اليد المصوبة</button><button class="opt" data-ok="0">الركبة</button><button class="opt" data-ok="0">الظهر</button></div>
+        <div class="fb"></div>
+      </div>
+      <a class="btn btn-navy" href="quiz-sokoot.html" style="margin-top:16px">الاختبار الإلكتروني — ٩ أسئلة</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <h4>منصة كرة اليد التعليمية</h4>
+      <p>مهارات كرة اليد باستراتيجية البنتاجرام — كلية علوم الرياضة، جامعة طنطا.</p>
+      <p>إعداد: أ.م.د ماجدة أبو اليزيد الغباشي</p>
+    </div>
+    <div>
+      <h4>روابط</h4>
+      <p><a href="skills.html">المهارات</a></p>
+      <p><a href="laws.html">قانون اللعبة</a></p>
+      <p><a href="quiz.html">الاختبار الإلكتروني</a></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.qq').forEach(function(box){{
+  var fb = box.querySelector('.fb');
+  box.querySelectorAll('.opt').forEach(function(btn){{
+    btn.addEventListener('click', function(){{
+      if (box.dataset.done) return;
+      box.dataset.done = '1';
+      var ok = btn.dataset.ok === '1';
+      box.querySelectorAll('.opt').forEach(function(b){{
+        b.disabled = true;
+        if (b.dataset.ok === '1') b.classList.add('correct');
+      }});
+      if (!ok) btn.classList.add('wrong');
+      fb.classList.add('show');
+      fb.style.color = ok ? '#1F7A5A' : '#A33B3B';
+      var correct = box.querySelector('.opt[data-ok="1"]').textContent;
+      fb.innerHTML = (ok ? '<b>إجابة صحيحة.</b> ' : '<b>غير صحيحة.</b> الإجابة الصحيحة: ' + correct + '. ') + box.dataset.ex;
+    }});
+  }});
+}});
+(function(){{
+  var slides=[].slice.call(document.querySelectorAll('.deck-slide'));
+  if(!slides.length) return;
+  var i=0, playing=true, timer=null, DUR=5500;
+  var cnt=document.getElementById('deckCount'), bar=document.getElementById('deckBar'), btn=document.getElementById('deckToggle');
+  function ar(n){{return String(n).replace(/[0-9]/g,function(d){{return '٠١٢٣٤٥٦٧٨٩'[d];}});}}
+  function show(k){{
+    i=(k+slides.length)%slides.length;
+    slides.forEach(function(s,n){{s.classList.toggle('on', n===i);}});
+    cnt.textContent=ar(i+1)+' / '+ar(slides.length);
+    bar.style.width=((i+1)/slides.length*100)+'%';
+  }}
+  function next(){{show(i+1);}}
+  function play(){{playing=true;btn.textContent='⏸ إيقاف';clearInterval(timer);timer=setInterval(next,DUR);}}
+  function pause(){{playing=false;btn.textContent='▶ تشغيل';clearInterval(timer);}}
+  btn.addEventListener('click',function(){{playing?pause():play();}});
+  document.getElementById('deckNext').addEventListener('click',function(){{next();if(playing){{clearInterval(timer);timer=setInterval(next,DUR);}}}});
+  document.getElementById('deckPrev').addEventListener('click',function(){{show(i-1);if(playing){{clearInterval(timer);timer=setInterval(next,DUR);}}}});
+  show(0); play();
+}})();
+</script>
+</body>
+</html>
