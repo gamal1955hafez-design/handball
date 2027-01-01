@@ -1,0 +1,233 @@
+<!doctype html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>التمرير البندولي — منصة كرة اليد التعليمية</title>
+<meta name="description" content="التمرير البندولي في كرة اليد بمراحل البنتاجرام الخمس: المعرفة، التخطيط، اتخاذ القرار، التطبيق، التقويم.">
+<link rel="stylesheet" href="style.css">
+<style>
+.deck{position:relative;background:#0A1B33;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);margin-top:18px}
+.deck-stage{position:relative;aspect-ratio:16/9;min-height:280px}
+.deck-slide{position:absolute;inset:0;display:flex;align-items:center;gap:22px;padding:clamp(18px,3.2vw,40px);opacity:0;transition:opacity .5s ease;pointer-events:none}
+.deck-slide.on{opacity:1;pointer-events:auto}
+.deck-text{flex:1 1 55%;min-width:0}
+.deck-text h4{font-family:Cairo,sans-serif;font-weight:800;color:#fff;font-size:clamp(16px,2.4vw,26px);line-height:1.7;margin:0}
+.deck-sub{color:#C9D4E2;font-size:clamp(12px,1.5vw,15px);margin-top:10px;font-family:Cairo,sans-serif}
+.deck-media{flex:0 0 40%;height:78%;background:#fff;border-radius:14px;display:flex;align-items:center;justify-content:center;overflow:hidden;border:2px solid rgba(200,162,74,.45)}
+.deck-media img{width:100%;height:100%;object-fit:contain;padding:8px}
+.deck-media.photo img{object-fit:cover;padding:0}
+.deck-slide.title-slide{flex-direction:column;justify-content:center;text-align:center;gap:8px}
+.deck-slide.title-slide .deck-text{flex:0 0 auto}
+.deck-bar{display:flex;align-items:center;gap:10px;padding:12px 16px;background:rgba(255,255,255,.05);border-top:1px solid rgba(255,255,255,.08);flex-wrap:wrap}
+.deck-btn{font-family:Cairo,sans-serif;font-weight:700;font-size:14px;background:var(--gold);color:#14212F;border:none;border-radius:10px;padding:9px 16px;cursor:pointer}
+.deck-btn.ghost{background:rgba(255,255,255,.12);color:#fff;padding:9px 14px;font-size:16px}
+.deck-count{font-family:Cairo,sans-serif;font-weight:700;color:#E4CE95;font-size:13px;min-width:64px;text-align:center}
+.deck-progress{flex:1;min-width:80px;height:5px;background:rgba(255,255,255,.14);border-radius:99px;overflow:hidden}
+.deck-progress i{display:block;height:100%;width:0;background:var(--gold);transition:width .4s linear}
+.deck-note{color:#8FA0B6;font-size:12.5px;padding:0 16px 12px;background:rgba(255,255,255,.05)}
+@media (max-width:640px){
+  .deck-stage{aspect-ratio:auto;min-height:330px}
+  .deck-slide{position:relative;display:none;flex-direction:column;padding:18px}
+  .deck-slide.on{display:flex}
+  .deck-media{flex:0 0 auto;width:100%;height:190px}
+  .deck-text h4{font-size:17px}
+}
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
+        <polygon points="20,3 36,15 30,34 10,34 4,15" fill="none" stroke="#0A1B33" stroke-width="2.5"/>
+        <polyline points="20,3 30,34 4,15 36,15 10,34 20,3" fill="none" stroke="#C8A24A" stroke-width="1.6"/>
+      </svg>
+      <span>منصة كرة اليد التعليمية<small>استراتيجية البنتاجرام — جامعة طنطا</small></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="strategy.html">الاستراتيجية</a>
+      <a href="skills.html" aria-current="page">المهارات</a>
+      <a href="laws.html">قانون اللعبة</a>
+      <a href="quiz.html">الاختبار</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">الرئيسية</a> / <a href="skills.html">المهارات</a> / التمرير البندولي</div>
+    <span class="kicker">المهارة ٣ من ١٤ — المهارات الهجومية</span>
+    <h1>التمرير البندولي</h1>
+    <p>تمرير المسافات القصيرة، تتأرجح فيه الذراع كالبندول وتكتسب الرمية حدتها من مدّ مفصل المرفق. له ثلاث صور: أمام الجسم، ومن خلف الجسم، وللخلف. الصفحة كاملة بمراحل البنتاجرام الخمس.</p>
+    <div class="chips" style="margin-top:22px">
+      <a class="chip" href="#s1"><b>١</b> المعرفة</a>
+      <a class="chip" href="#s2"><b>٢</b> التخطيط</a>
+      <a class="chip" href="#s3"><b>٣</b> اتخاذ القرار</a>
+      <a class="chip" href="#s4"><b>٤</b> التطبيق</a>
+      <a class="chip" href="#s5"><b>٥</b> التقويم</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap-narrow">
+<div class="tech-block" id="s1">
+      <span class="kicker">المرحلة ١ — المعرفة</span>
+      <h3 style="margin-top:6px">ما هو التمرير البندولي؟</h3>
+      <p style="color:var(--muted);font-size:15.5px">التمرير البندولي من التمريرات التي تخدم سرعة اللعب، وفيه تتأرجح الذراع على شكل بندول ناحية الزميلة، ويكتسب التمرير حدته من مدّ مفصل المرفق. ويُستخدم للمسافات القصيرة فقط، وهو أكثر استخدامًا داخل اللعب.</p>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:20px 0 8px">أهمية المهارة</h4>
+      <div class="point"><span class="dot"></span><p>من أهم التمريرات للمسافات القصيرة، وأكثرها استخدامًا خلال اللعب.</p></div><div class="point"><span class="dot"></span><p>يسرّع اللعب، ولذلك يجب الاهتمام به في مرحلة مبكرة من عملية التعلم.</p></div><div class="point"><span class="dot"></span><p>يفتح زوايا تمرير لا تصلح معها التمريرة الكرباجية، مثل التمرير من خلف الجسم والتمرير للخلف.</p></div>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:20px 0 8px">مواضع استخدامها في اللعب</h4>
+      <div class="point"><span class="dot"></span><p>التمرير السريع بين لاعبتين متقاربتين أثناء بناء الهجمة.</p></div><div class="point"><span class="dot"></span><p>تمرير الكرة إلى الزميلة الخلفية أثناء تقدم اللاعبة بالكرة للأمام.</p></div><div class="point"><span class="dot"></span><p>تمرير من خلف الجسم عندما تحاصر المدافعة يد اللاعبة أو جسمها.</p></div>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:20px 0 8px">الأسئلة الجوهرية</h4>
+      <div class="point"><span class="dot"></span><p>أي صورة من صور البندولي تناسب هذا الموقف: أمام الجسم أم من خلفه أم للخلف؟</p></div><div class="point"><span class="dot"></span><p>هل أرى الزميلة فعلًا قبل أن أمرر من خلف جسمي؟</p></div><div class="point"><span class="dot"></span><p>أي قدم أقدّم لحظة التمرير؟</p></div>
+    </div><div class="tech-block" id="s2"><span class="kicker">المرحلة ٢ — التخطيط</span><h3 style="margin-top:6px">خطوات الأداء الفني بالترتيب</h3><p style="color:var(--muted);font-size:15.5px">لكل صورة من صور التمرير البندولي ثلاث مراحل: تمهيدية، ثم أساسية (دفع الكرة)، ثم نهائية (متابعة).</p><div class="tech-block">
+      <h3>أ) البندولي أمام الجسم <span class="tag">الصورة الأولى</span></h3>
+      <p style="color:var(--muted);font-size:15.5px">تُستخدم عند وصول الكرة أمام الصدر ومسكها في مستوى الحوض، وتكون حركة تمرير الكرة في نفس اتجاه حركة اللاعبة.</p>
+      <ol class="steps"><li><b>التمهيدية:</b> تتأرجح الذراع واليد الممسكة بالكرة في حركة جانبية كحركة البندول.</li><li><b>الأساسية:</b> تبدأ حركة دفع الكرة عندما تخترق الكرة جانب الجسم.</li><li><b>النهائية:</b> تدفع الكرة بدوران رسغ اليد ودفعها بالأصابع.</li><li><b>القدم:</b> على اللاعبة اليمنى وضع القدم اليسرى أمامًا أثناء التمرير.</li></ol>
+    </div><div class="tech-block">
+      <h3>ب) البندولي من خلف الجسم <span class="tag">خلف الرأس وخلف الظهر</span></h3>
+      <p style="color:var(--muted);font-size:15.5px">صورتان: تمرير من خلف الرأس، وتمرير من خلف الظهر. والفرق بينهما اتجاه راحة اليد والأصابع: فإن كانتا لأعلى فالتمرير من خلف الرأس، وإن كانتا لأسفل فالتمرير من خلف الظهر.</p>
+      <ol class="steps"><li><b>شرط الرؤية:</b> لا تمرر اللاعبة إلا في حالة رؤية الزميلة المستقبلة.</li><li><b>الإمساك:</b> إمساك جيد بالكرة بيد واحدة.</li><li><b>الاتجاه:</b> يكون التمرير للأمام دائمًا.</li><li><b>التمهيدية:</b> نقل الكرة إلى يد واحدة، ثم مرجحة الذراع الحاملة للكرة للخلف، ولفّ الجذع جهة الزميلة المستقبلة مع وضع القدم المعاكسة أمامًا.</li><li><b>الأساسية والنهائية:</b> دفع الكرة نتيجة مرجحة الذراع ودوران الجذع، ثم فرد ذراع التمرير ومتابعة الكرة بالأصابع.</li></ol>
+    </div><div class="tech-block">
+      <h3>ج) البندولي للخلف <span class="tag">تمرير للزميلة الخلفية</span></h3>
+      <p style="color:var(--muted);font-size:15.5px">تُستخدم عند وصول الكرة للاعبة ومسكها في مستوى الحوض، وتُسمّى بذلك لأنها توصل الكرة إلى الزميلة الخلفية خلال حركة اللاعبة المستحوذة على الكرة للأمام، فتكون حركة تمرير الكرة عكس اتجاه حركة اللاعبة المرسلة.</p>
+      <ol class="steps"><li><b>التمهيدية:</b> تمسك الكرة اليد المستخدمة، وراحة اليد لأعلى، ويظل الذراع مرتخيًا وممتدًا للخلف.</li><li><b>الأساسية:</b> تتأرجح الذراع واليد حاملة الكرة حركة للأمام ثم للخلف بسرعة كحركة البندول.</li><li><b>النهائية:</b> تدفع الكرة بالأصابع، مع وضع القدم اليسرى أمامًا لحظة خروج الكرة من اليد الممررة (والعكس للاعبة اليسرى).</li></ol>
+    </div></div><div class="tech-block" id="s3">
+      <span class="kicker">المرحلة ٣ — اتخاذ القرار</span>
+      <h3 style="margin-top:6px">أي صورة بندولية أختار؟</h3>
+      <p style="color:var(--muted);font-size:15.5px">الاختيار يتوقف على مكان الكرة، واتجاه حركتي، ومكان المدافعة، وهل أرى الزميلة أم لا.</p>
+      <table class="tbl" style="margin-top:16px">
+        <thead><tr><th>الصورة</th><th>متى أستخدمها</th><th>شرط أساسي</th></tr></thead>
+        <tbody>
+          <tr><td>أمام الجسم</td><td>الكرة أمام الصدر أو في مستوى الحوض، والزميلة أمامي أو بجانبي.</td><td>حركة التمرير في نفس اتجاه حركتي.</td></tr>
+          <tr><td>من خلف الجسم</td><td>عندما تحاصر المدافعة يدي أو جسمي من الأمام.</td><td>رؤية الزميلة، وإمساك جيد بيد واحدة.</td></tr>
+          <tr><td>للخلف</td><td>عندما أتقدم بالكرة وتوجد زميلة خلفي في وضع أفضل.</td><td>راحة اليد لأعلى والذراع ممتد للخلف.</td></tr>
+        </tbody>
+      </table>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:24px 0 8px">قرارات في الموقف</h4>
+      <div class="point"><span class="dot"></span><p>لو مش شايفة الزميلة، ممنوع التمرير من خلف الجسم؛ البديل هو الاحتفاظ بالكرة أو تغيير اتجاه الحركة.</p></div><div class="point"><span class="dot"></span><p>لو المسافة قصيرة والوقت ضيق، البندولي أسرع من الكرباجي.</p></div><div class="point"><span class="dot"></span><p>لو الزميلة بعيدة، البندولي لا يصلح؛ أرجع للتمرير الكرباجي.</p></div>
+    </div><div class="tech-block" id="s4">
+      <span class="kicker">المرحلة ٤ — التطبيق</span>
+      <h3 style="margin-top:6px">الفيديو ثم التدريبات</h3>
+      <p style="color:var(--muted);font-size:15.5px">شرائح مصوّرة تشرح المهارة جملة بجملة: رسومات لمراحل الأداء، ولقطات حقيقية من المباريات. العرض بدون صوت.</p>
+      <div class="deck" id="deck">
+        <div class="deck-stage"><div class="deck-slide title-slide"><div class="deck-text"><h4>التمرير البندولي</h4><p class="deck-sub">كرة اليد — تمرير المسافات القصيرة</p></div></div><div class="deck-slide"><div class="deck-text"><h4>البندولي للتمريرات القصيرة، والذراع تتأرجح كالبندول.</h4></div><div class="deck-media photo"><img src="ph-pass.jpg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>حدّة التمريرة بتيجي من مدّ مفصل المرفق، مش من قوة الذراع.</h4></div><div class="deck-media"><img src="d-arm.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>أمام الجسم: الكرة في مستوى الحوض، والحركة في نفس اتجاه حركتي.</h4></div><div class="deck-media"><img src="d-pendulum.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>الدفع يبدأ لما الكرة تخترق جانب الجسم، وبعدها دفع بالرسغ والأصابع.</h4></div><div class="deck-media"><img src="d-chest.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>القدم اليسرى قدام لحظة التمرير للاعبة اليمنى.</h4></div><div class="deck-media"><img src="d-stance.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>من خلف الجسم: شرطها إني أشوف الزميلة، وإمساك قوي بيد واحدة.</h4></div><div class="deck-media photo"><img src="ph-defence.jpg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>راحة اليد لأعلى ← التمرير من خلف الرأس. راحة اليد لأسفل ← من خلف الظهر.</h4></div><div class="deck-media"><img src="d-pendulum.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>للخلف: الكرة للزميلة اللي ورايا، وحركة التمرير عكس اتجاه حركتي.</h4></div><div class="deck-media"><img src="d-court.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>في كل صور البندولي: التمرير للأمام دائمًا، والكرة تخرج من جانب الجسم.</h4></div><div class="deck-media"><img src="d-three.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>تدريب: تمرير قصير بين لاعبتين على مسافة قريبة، وبعدها زيادة السرعة.</h4></div><div class="deck-media"><img src="d-pair.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>تدريب: تمرير من خلف الجسم مع مدافعة سلبية واقفة أمامك.</h4></div><div class="deck-media"><img src="d-court.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>أخطاء شائعة: عدم مرجحة الذراع من مفصل الكتف، وراحة اليد مواجهة للأرض.</h4></div><div class="deck-media"><img src="d-errors.svg" alt=""></div></div><div class="deck-slide title-slide"><div class="deck-text"><h4>جرّبي الاختبار الإلكتروني وقيمي نفسك.</h4><p class="deck-sub">منصة كرة اليد التعليمية — استراتيجية البنتاجرام</p></div></div></div>
+        <div class="deck-bar">
+          <button class="deck-btn" id="deckToggle" type="button">⏸ إيقاف</button>
+          <button class="deck-btn ghost" id="deckPrev" type="button" aria-label="السابق">›</button>
+          <span class="deck-count" id="deckCount">١ / ١</span>
+          <button class="deck-btn ghost" id="deckNext" type="button" aria-label="التالي">‹</button>
+          <div class="deck-progress"><i id="deckBar"></i></div>
+        </div>
+        <div class="deck-note">عرض الشرائح — النسخة الصوتية قريبًا</div>
+      </div>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:26px 0 8px">الخطوات التعليمية</h4>
+      <div class="learn-step"><span class="n">١</span><div><h4>العرض والنماذج</h4><div class="goal">الهدف: صورة ذهنية صحيحة</div><p>عرض أكثر من نموذج للمهارة كوحدة واحدة عدة مرات (أربع مرات على الأقل) من أكثر من اتجاه: بالمواجهة وبالجانب، ثم التأكيد على الصعوبات الرئيسية.</p></div></div>
+      <div class="learn-step"><span class="n">٢</span><div><h4>الشرح اللفظي الموجز</h4><div class="goal">الهدف: فهم أهم النقاط</div><p>شرح موجز ودقيق على أهم النقاط فقط، مع بيان أهمية المهارة ومتى تُستخدم في المباريات، وربط الشرح بالعرض.</p></div></div>
+      <div class="learn-step"><span class="n">٣</span><div><h4>من الثبات إلى الحركة</h4><div class="goal">الهدف: تدرج في الصعوبة</div><p>التدريب بالعدد من الثبات، ثم من الحركة الخفيفة، ثم زيادة سرعة الأداء، مع مراعاة الفروق الفردية وتقسيم المتكافئات في مجموعات.</p></div></div>
+      <div class="learn-step"><span class="n">٤</span><div><h4>المسابقات الصغيرة</h4><div class="goal">الهدف: التطبيق تحت ضغط</div><p>مسابقات بشروط واضحة ومتدرجة: منافسة سلبية، ثم إيجابية، ثم الأداء تحت تأثير عنصر بدني.</p></div></div>
+      <div class="learn-step"><span class="n">٥</span><div><h4>الملاحظة وتصحيح الأخطاء</h4><div class="goal">الهدف: تصحيح فوري دون تثبيت الخطأ</div><p>ملاحظة المعلمة وتوجيه الطالبات، ثم المشاهدة الإيجابية بين الطالبات. يُصحَّح الخطأ أولًا بأول: الأكبر أولًا ثم الأقل، والقدمان أولًا، وعدم تكرار أو تصوير الأداء الخاطئ.</p></div></div>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:26px 0 8px">تدريبات عملية</h4>
+      <ol class="steps"><li>تمرير قصير بين لاعبتين على مسافة قريبة، ثم زيادة السرعة تدريجيًا.</li><li>تمرير بندولي أمام الجسم أثناء الجري الخفيف، والكرة لا تتوقف.</li><li>تمرير من خلف الجسم مع مدافعة سلبية تقف أمام اللاعبة وتحاصر يدها.</li><li>تمرير للخلف أثناء التقدم للأمام، والزميلة خلف اللاعبة تستلم وتعيد.</li><li>لعبة مصغّرة بشرط استخدام تمريرة بندولية واحدة على الأقل في كل هجمة.</li></ol>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:26px 0 8px">الأخطاء الشائعة</h4>
+      <table class="tbl err-table">
+        <thead><tr><th>الخطأ</th><th>التصحيح</th></tr></thead>
+        <tbody><tr><td>عدم مرجحة الذراع من مفصل الكتف</td><td>المرجحة تبدأ من مفصل الكتف كحركة البندول، لا من المرفق.</td></tr>
+          <tr><td>راحة اليد الحاملة للكرة مواجهة للأرض</td><td>راحة اليد لأعلى في البندولي للخلف، ولأسفل فقط في صورة خلف الظهر.</td></tr>
+          <tr><td>التمرير من خلف الجسم دون رؤية الزميلة</td><td>لا تمرر إلا بعد التأكد بالبصر من مكان الزميلة.</td></tr>
+          <tr><td>إمساك ضعيف بالكرة بيد واحدة</td><td>إمساك جيد بأصابع مفرودة على الكرة قبل المرجحة.</td></tr>
+          <tr><td>التمرير لمسافة طويلة بالبندولي</td><td>البندولي للمسافات القصيرة فقط، والكرباجي للمتوسطة والطويلة.</td></tr></tbody>
+      </table>
+    </div><div class="tech-block" id="s5">
+      <span class="kicker">المرحلة ٥ — التقويم</span>
+      <h3 style="margin-top:6px">قيمي نفسك</h3>
+      <p style="color:var(--muted);font-size:15.5px">بطاقة ملاحظة للأداء العملي تملأها الطالبة لنفسها أو تملأها زميلتها، ثم اختبار إلكتروني للمعرفة.</p>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:22px 0 8px">بطاقة ملاحظة الأداء</h4>
+      <table class="tbl">
+        <thead><tr><th>المعيار</th><th>أدّته صحيحًا</th><th>أدّته بمساعدة</th><th>لم تؤدّه</th></tr></thead>
+        <tbody><tr><td>اتخاذ وضع الاستعداد قبل التمرير</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>اختيار الصورة المناسبة للموقف</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>المرجحة من مفصل الكتف كالبندول</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>اتجاه راحة اليد الصحيح</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>دفع الكرة بالرسغ والأصابع</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>وضع القدم اليسرى أمامًا لحظة التمرير</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>رؤية الزميلة قبل التمرير من خلف الجسم</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>إمساك الكرة بيد واحدة بإحكام</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>دقة التمريرة ووصولها لمستوى الزميلة</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>سرعة العودة لوضع الاستعداد بعد التمرير</td><td>☐</td><td>☐</td><td>☐</td></tr></tbody>
+      </table>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:26px 0 8px">أسئلة سريعة</h4>
+      <div class="qq" data-ex="البندولي من تمريرات المسافات القصيرة، ويكتسب حدته من مدّ مفصل المرفق.">
+        <p>١. التمرير البندولي يُستخدم أساسًا لـ:</p>
+        <div class="opts"><button class="opt" data-ok="0">المسافات الطويلة</button><button class="opt" data-ok="1">المسافات القصيرة</button><button class="opt" data-ok="0">التصويب على المرمى</button></div>
+        <div class="fb"></div>
+      </div>
+      <div class="qq" data-ex="راحة اليد لأعلى ← خلف الرأس، ولأسفل ← خلف الظهر.">
+        <p>٢. إذا كانت راحة اليد والأصابع لأعلى، فالتمرير من:</p>
+        <div class="opts"><button class="opt" data-ok="0">خلف الظهر</button><button class="opt" data-ok="1">خلف الرأس</button><button class="opt" data-ok="0">أمام الجسم</button></div>
+        <div class="fb"></div>
+      </div>
+      <div class="qq" data-ex="لا تمرر اللاعبة من خلف جسمها إلا إذا كانت ترى الزميلة المستقبلة.">
+        <p>٣. شرط التمرير من خلف الجسم:</p>
+        <div class="opts"><button class="opt" data-ok="0">أن تكون المسافة طويلة</button><button class="opt" data-ok="1">أن ترى اللاعبة الزميلة</button><button class="opt" data-ok="0">أن تكون واقفة</button></div>
+        <div class="fb"></div>
+      </div>
+      <a class="btn btn-navy" href="quiz-bunduli.html" style="margin-top:16px">الاختبار الإلكتروني — ١٠ أسئلة</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <h4>منصة كرة اليد التعليمية</h4>
+      <p>مهارات كرة اليد باستراتيجية البنتاجرام — كلية علوم الرياضة، جامعة طنطا.</p>
+      <p>إعداد: أ.م.د ماجدة أبو اليزيد الغباشي</p>
+    </div>
+    <div>
+      <h4>روابط</h4>
+      <p><a href="skills.html">المهارات</a></p>
+      <p><a href="laws.html">قانون اللعبة</a></p>
+      <p><a href="quiz.html">الاختبار الإلكتروني</a></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.qq').forEach(function(box){{
+  var fb = box.querySelector('.fb');
+  box.querySelectorAll('.opt').forEach(function(btn){{
+    btn.addEventListener('click', function(){{
+      if (box.dataset.done) return;
+      box.dataset.done = '1';
+      var ok = btn.dataset.ok === '1';
+      box.querySelectorAll('.opt').forEach(function(b){{
+        b.disabled = true;
+        if (b.dataset.ok === '1') b.classList.add('correct');
+      }});
+      if (!ok) btn.classList.add('wrong');
+      fb.classList.add('show');
+      fb.style.color = ok ? '#1F7A5A' : '#A33B3B';
+      var correct = box.querySelector('.opt[data-ok="1"]').textContent;
+      fb.innerHTML = (ok ? '<b>إجابة صحيحة.</b> ' : '<b>غير صحيحة.</b> الإجابة الصحيحة: ' + correct + '. ') + box.dataset.ex;
+    }});
+  }});
+}});
+(function(){{
+  var slides=[].slice.call(document.querySelectorAll('.deck-slide'));
+  if(!slides.length) return;
+  var i=0, playing=true, timer=null, DUR=5500;
+  var cnt=document.getElementById('deckCount'), bar=document.getElementById('deckBar'), btn=document.getElementById('deckToggle');
+  function ar(n){{return String(n).replace(/[0-9]/g,function(d){{return '٠١٢٣٤٥٦٧٨٩'[d];}});}}
+  function show(k){{
+    i=(k+slides.length)%slides.length;
+    slides.forEach(function(s,n){{s.classList.toggle('on', n===i);}});
+    cnt.textContent=ar(i+1)+' / '+ar(slides.length);
+    bar.style.width=((i+1)/slides.length*100)+'%';
+  }}
+  function next(){{show(i+1);}}
+  function play(){{playing=true;btn.textContent='⏸ إيقاف';clearInterval(timer);timer=setInterval(next,DUR);}}
+  function pause(){{playing=false;btn.textContent='▶ تشغيل';clearInterval(timer);}}
+  btn.addEventListener('click',function(){{playing?pause():play();}});
+  document.getElementById('deckNext').addEventListener('click',function(){{next();if(playing){{clearInterval(timer);timer=setInterval(next,DUR);}}}});
+  document.getElementById('deckPrev').addEventListener('click',function(){{show(i-1);if(playing){{clearInterval(timer);timer=setInterval(next,DUR);}}}});
+  show(0); play();
+}})();
+</script>
+</body>
+</html>
