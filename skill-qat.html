@@ -1,0 +1,254 @@
+<!doctype html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قطع وتشتيت الكرة وحائط الصد — منصة كرة اليد التعليمية</title>
+<meta name="description" content="قطع وتشتيت الكرة وإعاقة التصويب وحائط الصد والدفاع ضد التنطيط، بمراحل البنتاجرام الخمس.">
+<link rel="stylesheet" href="style.css">
+<style>
+.deck{position:relative;background:#0A1B33;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);margin-top:18px}
+.deck-stage{position:relative;aspect-ratio:16/9;min-height:280px}
+.deck-slide{position:absolute;inset:0;display:flex;align-items:center;gap:22px;padding:clamp(18px,3.2vw,40px);opacity:0;transition:opacity .5s ease;pointer-events:none}
+.deck-slide.on{opacity:1;pointer-events:auto}
+.deck-text{flex:1 1 55%;min-width:0}
+.deck-text h4{font-family:Cairo,sans-serif;font-weight:800;color:#fff;font-size:clamp(16px,2.4vw,26px);line-height:1.7;margin:0}
+.deck-sub{color:#C9D4E2;font-size:clamp(12px,1.5vw,15px);margin-top:10px;font-family:Cairo,sans-serif}
+.deck-media{flex:0 0 40%;height:78%;background:#fff;border-radius:14px;display:flex;align-items:center;justify-content:center;overflow:hidden;border:2px solid rgba(200,162,74,.45)}
+.deck-media img{width:100%;height:100%;object-fit:contain;padding:8px}
+.deck-media.photo img{object-fit:cover;padding:0}
+.deck-slide.title-slide{flex-direction:column;justify-content:center;text-align:center;gap:8px}
+.deck-slide.title-slide .deck-text{flex:0 0 auto}
+.deck-bar{display:flex;align-items:center;gap:10px;padding:12px 16px;background:rgba(255,255,255,.05);border-top:1px solid rgba(255,255,255,.08);flex-wrap:wrap}
+.deck-btn{font-family:Cairo,sans-serif;font-weight:700;font-size:14px;background:var(--gold);color:#14212F;border:none;border-radius:10px;padding:9px 16px;cursor:pointer}
+.deck-btn.ghost{background:rgba(255,255,255,.12);color:#fff;padding:9px 14px;font-size:16px}
+.deck-count{font-family:Cairo,sans-serif;font-weight:700;color:#E4CE95;font-size:13px;min-width:64px;text-align:center}
+.deck-progress{flex:1;min-width:80px;height:5px;background:rgba(255,255,255,.14);border-radius:99px;overflow:hidden}
+.deck-progress i{display:block;height:100%;width:0;background:var(--gold);transition:width .4s linear}
+.deck-note{color:#8FA0B6;font-size:12.5px;padding:0 16px 12px;background:rgba(255,255,255,.05)}
+@media (max-width:640px){
+  .deck-stage{aspect-ratio:auto;min-height:330px}
+  .deck-slide{position:relative;display:none;flex-direction:column;padding:18px}
+  .deck-slide.on{display:flex}
+  .deck-media{flex:0 0 auto;width:100%;height:190px}
+  .deck-text h4{font-size:17px}
+}
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
+        <polygon points="20,3 36,15 30,34 10,34 4,15" fill="none" stroke="#0A1B33" stroke-width="2.5"/>
+        <polyline points="20,3 30,34 4,15 36,15 10,34 20,3" fill="none" stroke="#C8A24A" stroke-width="1.6"/>
+      </svg>
+      <span>منصة كرة اليد التعليمية<small>استراتيجية البنتاجرام — جامعة طنطا</small></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="strategy.html">الاستراتيجية</a>
+      <a href="skills.html" aria-current="page">المهارات</a>
+      <a href="laws.html">قانون اللعبة</a>
+      <a href="quiz.html">الاختبار</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">الرئيسية</a> / <a href="skills.html">المهارات</a> / قطع وتشتيت الكرة وحائط الصد</div>
+    <span class="kicker">المهارة ١١ من ١٤ — المهارات الدفاعية</span>
+    <h1>قطع وتشتيت الكرة وحائط الصد</h1>
+    <p>هذه المهارات هي أدوات المدافعة ضد مهاجمة مستحوذة على الكرة: قطع الكرة أو تشتيتها، وإعاقة التصويب، وحائط الصد، والدفاع ضد التنطيط. الصفحة تشرح كل واحدة منها بمراحل البنتاجرام الخمس.</p>
+    <div class="chips" style="margin-top:22px">
+      <a class="chip" href="#s1"><b>١</b> المعرفة</a>
+      <a class="chip" href="#s2"><b>٢</b> التخطيط</a>
+      <a class="chip" href="#s3"><b>٣</b> اتخاذ القرار</a>
+      <a class="chip" href="#s4"><b>٤</b> التطبيق</a>
+      <a class="chip" href="#s5"><b>٥</b> التقويم</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap-narrow">
+<div class="tech-block" id="s1">
+      <span class="kicker">المرحلة ١ — المعرفة</span>
+      <h3 style="margin-top:6px">ما معنى قطع وتشتيت الكرة؟</h3>
+      <p style="color:var(--muted);font-size:15.5px">يستغل المدافع مهاراته الحركية الدفاعية خلال قيام المهاجمين باستقبال الكرة أو تمريرها أو التصويب، حيث ينتظر المدافع اللحظة المناسبة ليندفع في طريق الكرة، سواء لقطعها أو تشتيتها. ويدخل ضمن ذلك ملاحظة الكرات المرتدة من اتجاه المرمى، حيث يتطلب الأمر السيطرة عليها من جانب المدافعين ومنع المهاجمين من الوصول إليها.</p>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:20px 0 8px">أهمية المهارة</h4>
+      <div class="point"><span class="dot"></span><p>قطع الكرة ينهي هجمة المنافسة قبل أن تبدأ، ويحوّلها إلى هجوم خاطف.</p></div><div class="point"><span class="dot"></span><p>تشتيت الكرة يربك بناء الهجمة ويمنح الدفاع وقتًا للتنظيم.</p></div><div class="point"><span class="dot"></span><p>إعاقة التصويب وحائط الصد هما الخط الأخير قبل حارس المرمى.</p></div><div class="point"><span class="dot"></span><p>الدفاع ضد التنطيط يمنع المهاجمة من اختراق المسافات بالكرة.</p></div>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:20px 0 8px">مواضع استخدامها في اللعب</h4>
+      <div class="point"><span class="dot"></span><p>الاندفاع في طريق الكرة لحظة الاستقبال أو التمرير أو التصويب.</p></div><div class="point"><span class="dot"></span><p>ملاحظة الكرات المرتدة من المرمى والسيطرة عليها.</p></div><div class="point"><span class="dot"></span><p>إعاقة التصويب في اللحظة نفسها، وحائط الصد أمام المهاجمة.</p></div><div class="point"><span class="dot"></span><p>الدفاع ضد التنطيط بوضع اليد بين يد المهاجمة والكرة.</p></div>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:20px 0 8px">الأسئلة الجوهرية</h4>
+      <div class="point"><span class="dot"></span><p>هل هذه هي اللحظة المناسبة للاندفاع نحو الكرة؟</p></div><div class="point"><span class="dot"></span><p>هل أندفع لقطع الكرة أم أُعيق التصويب؟</p></div><div class="point"><span class="dot"></span><p>هل أستخدم الذراعين معًا في حائط الصد أم ذراعًا واحدة؟</p></div>
+    </div><div class="tech-block" id="s2"><span class="kicker">المرحلة ٢ — التخطيط</span><h3 style="margin-top:6px">خطوات الأداء الفني بالترتيب</h3><p style="color:var(--muted);font-size:15.5px">لكل أداة دفاعية توقيتها: القطع لحظة الكرة في الهواء، والإعاقة لحظة التصويب، وحائط الصد قبل انطلاق الكرة، والدفاع ضد التنطيط لحظة صعود الكرة.</p><div class="tech-block">
+      <h3>أ) قطع وتشتيت الكرة <span class="tag">التوقيت هو كل شيء</span></h3>
+      <p style="color:var(--muted);font-size:15.5px">يستغل المدافع مهاراته الدفاعية خلال استقبال المهاجمين للكرة أو تمريرها أو التصويب.</p>
+      <ol class="steps"><li><b>الانتظار:</b> ينتظر المدافع اللحظة المناسبة ولا يندفع قبلها.</li><li><b>الاندفاع:</b> يندفع في طريق الكرة إما لقطعها أو لتشتيتها.</li><li><b>الكرات المرتدة:</b> ملاحظة الكرات المرتدة من اتجاه المرمى والسيطرة عليها.</li><li><b>المنع:</b> منع المهاجمين من الوصول إلى الكرة المرتدة.</li></ol>
+    </div><div class="tech-block">
+      <h3>ب) إعاقة التصويبات <span class="tag">الحركة في لحظة التصويب</span></h3>
+      <p style="color:var(--muted);font-size:15.5px">تتطلب كثير من المواقف الدفاعية من المدافع عدم الاندفاع والتسرع.</p>
+      <ol class="steps"><li><b>لا تندفع:</b> عدم الاندفاع والتسرع قبل التصويب.</li><li><b>التوقيت:</b> تكون الحركة الدفاعية في نفس اللحظة التي يتم فيها التصويب.</li><li><b>الإعاقة:</b> يسرع المدافع بإعاقة الكرة لحظة انطلاقها.</li></ol>
+    </div><div class="tech-block">
+      <h3>ج) حائط الصد <span class="tag">لمنع التصويب ومساعدة الحارس</span></h3>
+      <p style="color:var(--muted);font-size:15.5px">يُستخدم الذراع لمنع التصويب على المرمى، وكذلك لمساعدة حارس المرمى في الدفاع عن المرمى.</p>
+      <ol class="steps"><li><b>العوامل النفسية:</b> الشجاعة والجرأة من أهم العوامل النفسية المساعدة.</li><li><b>العوامل الحركية:</b> مقابلة المنافس باتزان جيد، والوقفة الدفاعية الصحيحة.</li><li><b>القرب:</b> القرب من ذراع التصويب، واستخدام كلتا الذراعين عند الصد.</li><li><b>الذراعان:</b> تكونان قريبتين من بعضهما حتى يصعب مرور الكرة بينهما، مع ثني المرفقين قليلًا والحفاظ على امتداد الذراعين واليدين والأصابع للأعلى.</li><li><b>الصد:</b> محاولة صد الكرة بكف اليدين أو تحت الذراع، مع ضرورة التركيز على الكرة.</li></ol>
+    </div><div class="tech-block">
+      <h3>د) الدفاع ضد التنطيط <span class="tag">من أهم مهام المدافعة المتقدمة</span></h3>
+      <p style="color:var(--muted);font-size:15.5px">يُعد الدفاع ضد التنطيط من أهم مهام المدافع، وخاصة المدافع المتقدم.</p>
+      <ol class="steps"><li><b>التركيز:</b> تكون المدافعة في كامل تركيز انتباهها.</li><li><b>الملاحظة:</b> تلاحظ الكرة وهي ترتد من الأرض وفي طريق صعودها إلى أعلى.</li><li><b>التوقيت:</b> في هذا التوقيت تضع يدها بين يد المهاجمة والكرة.</li><li><b>الدفع:</b> تدفع الكرة للأمام في عكس اتجاه المهاجمة.</li></ol>
+    </div></div><div class="tech-block" id="s3">
+      <span class="kicker">المرحلة ٣ — اتخاذ القرار</span>
+      <h3 style="margin-top:6px">قطع أم إعاقة أم حائط صد؟</h3>
+      <p style="color:var(--muted);font-size:15.5px">القرار يعتمد على ما تفعله المهاجمة الآن: تستقبل، تمرر، تنطّط، أم تصوّب.</p>
+      <table class="tbl" style="margin-top:16px">
+        <thead><tr><th>الموقف</th><th>القرار</th><th>السبب</th></tr></thead>
+        <tbody>
+          <tr><td>الكرة في طريقها بين مهاجمتين</td><td>اندفاع لقطع الكرة أو تشتيتها</td><td>اللحظة المناسبة هي لحظة سير الكرة في الهواء.</td></tr>
+          <tr><td>المهاجمة في وضع التصويب</td><td>إعاقة التصويب في اللحظة نفسها</td><td>الحركة الدفاعية تكون مع لحظة التصويب لا قبلها.</td></tr>
+          <tr><td>المهاجمة تصوّب من فوق أو من الجانب</td><td>حائط صد بالذراعين قريبًا من ذراع التصويب</td><td>منع الكرة من المرور بين الذراعين ومساعدة الحارس.</td></tr>
+          <tr><td>المهاجمة تنطّط الكرة أمامي</td><td>وضع اليد بين يدها والكرة عند صعود الكرة</td><td>هذا هو توقيت الدفاع الصحيح ضد التنطيط.</td></tr>
+        </tbody>
+      </table>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:24px 0 8px">قرارات في الموقف</h4>
+      <div class="point"><span class="dot"></span><p>لا تندفع قبل أن تعرف اتجاه الكرة، فالاندفاع المبكر يفتح المسافة خلفك.</p></div><div class="point"><span class="dot"></span><p>في حائط الصد: الذراعان قريبتان، والمرفقان مثنيان قليلًا، والأصابع للأعلى.</p></div><div class="point"><span class="dot"></span><p>العين على الكرة في كل هذه المهارات، لا على جسم المهاجمة.</p></div>
+    </div><div class="tech-block" id="s4">
+      <span class="kicker">المرحلة ٤ — التطبيق</span>
+      <h3 style="margin-top:6px">الفيديو ثم التدريبات</h3>
+      <p style="color:var(--muted);font-size:15.5px">شرائح مصوّرة تشرح المهارة جملة بجملة: رسومات لمراحل الأداء، ولقطات حقيقية من المباريات. العرض بدون صوت.</p>
+      <div class="deck" id="deck">
+        <div class="deck-stage"><div class="deck-slide title-slide"><div class="deck-text"><h4>قطع وتشتيت الكرة وحائط الصد</h4><p class="deck-sub">كرة اليد — المهارات الدفاعية</p></div></div><div class="deck-slide"><div class="deck-text"><h4>المدافعة تنتظر اللحظة المناسبة ثم تندفع في طريق الكرة.</h4></div><div class="deck-media photo"><img src="ph-defence.jpg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>قطع الكرة أو تشتيتها لحظة الاستقبال أو التمرير أو التصويب.</h4></div><div class="deck-media"><img src="d-three.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>الكرات المرتدة من المرمى: السيطرة عليها ومنع المهاجمات من الوصول إليها.</h4></div><div class="deck-media"><img src="d-court.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>إعاقة التصويب: لا اندفاع ولا تسرع، الحركة في لحظة التصويب نفسها.</h4></div><div class="deck-media"><img src="d-shoot.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>حائط الصد: الشجاعة والجرأة والاتزان والوقفة الصحيحة.</h4></div><div class="deck-media"><img src="d-wall.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>القرب من ذراع التصويب واستخدام كلتا الذراعين.</h4></div><div class="deck-media"><img src="d-stance.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>الذراعان قريبتان، والمرفقان مثنيان قليلًا، والأصابع للأعلى.</h4></div><div class="deck-media"><img src="d-grip.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>الصد بكف اليدين أو تحت الذراع، مع التركيز على الكرة.</h4></div><div class="deck-media"><img src="d-wall.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>الدفاع ضد التنطيط: ملاحظة الكرة في طريق صعودها.</h4></div><div class="deck-media"><img src="d-dribble.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>ضعي يدك بين يد المهاجمة والكرة، وادفعيها في عكس اتجاهها.</h4></div><div class="deck-media"><img src="d-pair.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>أخطاء شائعة: الاندفاع المبكر، وفتح الذراعين، والنظر إلى جسم المهاجمة.</h4></div><div class="deck-media"><img src="d-errors.svg" alt=""></div></div><div class="deck-slide"><div class="deck-text"><h4>تدريب: قطع تمريرة، ثم إعاقة تصويب، ثم حائط صد أمام تصويبة من الوثب.</h4></div><div class="deck-media photo"><img src="ph-court.jpg" alt=""></div></div><div class="deck-slide title-slide"><div class="deck-text"><h4>جرّبي الاختبار الإلكتروني وقيمي نفسك.</h4><p class="deck-sub">منصة كرة اليد التعليمية — استراتيجية البنتاجرام</p></div></div></div>
+        <div class="deck-bar">
+          <button class="deck-btn" id="deckToggle" type="button">⏸ إيقاف</button>
+          <button class="deck-btn ghost" id="deckPrev" type="button" aria-label="السابق">›</button>
+          <span class="deck-count" id="deckCount">١ / ١</span>
+          <button class="deck-btn ghost" id="deckNext" type="button" aria-label="التالي">‹</button>
+          <div class="deck-progress"><i id="deckBar"></i></div>
+        </div>
+        <div class="deck-note">عرض الشرائح — النسخة الصوتية قريبًا</div>
+      </div>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:26px 0 8px">الخطوات التعليمية</h4>
+      <div class="learn-step"><span class="n">١</span><div><h4>العرض والنماذج</h4><div class="goal">الهدف: صورة ذهنية صحيحة</div><p>عرض أكثر من نموذج للمهارة كوحدة واحدة عدة مرات (أربع مرات على الأقل) من أكثر من اتجاه: بالمواجهة وبالجانب، ثم التأكيد على الصعوبات الرئيسية.</p></div></div>
+      <div class="learn-step"><span class="n">٢</span><div><h4>الشرح اللفظي الموجز</h4><div class="goal">الهدف: فهم أهم النقاط</div><p>شرح موجز ودقيق على أهم النقاط فقط، مع بيان أهمية المهارة ومتى تُستخدم في المباريات، وربط الشرح بالعرض.</p></div></div>
+      <div class="learn-step"><span class="n">٣</span><div><h4>من الثبات إلى الحركة</h4><div class="goal">الهدف: تدرج في الصعوبة</div><p>التدريب بالعدد من الثبات، ثم من الحركة الخفيفة، ثم زيادة سرعة الأداء، مع مراعاة الفروق الفردية وتقسيم المتكافئات في مجموعات.</p></div></div>
+      <div class="learn-step"><span class="n">٤</span><div><h4>المسابقات الصغيرة</h4><div class="goal">الهدف: التطبيق تحت ضغط</div><p>مسابقات بشروط واضحة ومتدرجة: منافسة سلبية، ثم إيجابية، ثم الأداء تحت تأثير عنصر بدني.</p></div></div>
+      <div class="learn-step"><span class="n">٥</span><div><h4>الملاحظة وتصحيح الأخطاء</h4><div class="goal">الهدف: تصحيح فوري دون تثبيت الخطأ</div><p>ملاحظة المعلمة وتوجيه الطالبات، ثم المشاهدة الإيجابية بين الطالبات. يُصحَّح الخطأ أولًا بأول: الأكبر أولًا ثم الأقل، والقدمان أولًا، وعدم تكرار أو تصوير الأداء الخاطئ.</p></div></div>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:26px 0 8px">تدريبات عملية</h4>
+      <ol class="steps"><li>قطع تمريرة بين مهاجمتين، مع التأكيد على توقيت الاندفاع لا سرعته.</li><li>تشتيت تمريرة باليد الممتدة، ثم السيطرة على الكرة.</li><li>إعاقة تصويب من الثبات، ثم من الجري، مع الحركة في لحظة التصويب.</li><li>حائط صد أمام تصويبة من الوثب، مع الذراعين قريبتين والأصابع للأعلى.</li><li>الدفاع ضد التنطيط: وضع اليد بين يد المهاجمة والكرة عند صعودها.</li></ol>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:26px 0 8px">الأخطاء الشائعة</h4>
+      <table class="tbl err-table">
+        <thead><tr><th>الخطأ</th><th>التصحيح</th></tr></thead>
+        <tbody><tr><td>الاندفاع المبكر قبل معرفة اتجاه الكرة</td><td>الانتظار حتى تصبح الكرة في طريق يمكن الوصول إليه.</td></tr>
+          <tr><td>فتح الذراعين بعيدًا في حائط الصد</td><td>الذراعان قريبتان من بعضهما حتى يصعب مرور الكرة.</td></tr>
+          <tr><td>رفع المرفقين وفرد الذراعين دون ثني</td><td>ثني المرفقين قليلًا مع الحفاظ على الامتداد للأعلى.</td></tr>
+          <tr><td>النظر إلى جسم المهاجمة أو قدميها</td><td>التركيز على الكرة، فهي ما يمكن اعتراضه.</td></tr>
+          <tr><td>إعاقة التصويب قبل انطلاق الكرة</td><td>الحركة الدفاعية في اللحظة نفسها التي يتم فيها التصويب.</td></tr>
+          <tr><td>الدفاع ضد التنطيط عند نزول الكرة فقط</td><td>وضع اليد بين يد المهاجمة والكرة في طريق صعودها.</td></tr></tbody>
+      </table>
+    </div><div class="tech-block" id="s5">
+      <span class="kicker">المرحلة ٥ — التقويم</span>
+      <h3 style="margin-top:6px">قيمي نفسك</h3>
+      <p style="color:var(--muted);font-size:15.5px">بطاقة ملاحظة للأداء العملي تملأها الطالبة لنفسها أو تملأها زميلتها، ثم اختبار إلكتروني للمعرفة.</p>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:22px 0 8px">بطاقة ملاحظة الأداء</h4>
+      <table class="tbl">
+        <thead><tr><th>المعيار</th><th>أدّته صحيحًا</th><th>أدّته بمساعدة</th><th>لم تؤدّه</th></tr></thead>
+        <tbody><tr><td>انتظار اللحظة المناسبة</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>الاندفاع في طريق الكرة</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>قطع الكرة أو تشتيتها</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>ملاحظة الكرات المرتدة</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>عدم الاندفاع قبل التصويب</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>الإعاقة في لحظة التصويب</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>الشجاعة والجرأة في حائط الصد</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>الذراعان قريبتان والأصابع للأعلى</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>الصد بكف اليدين أو تحت الذراع</td><td>☐</td><td>☐</td><td>☐</td></tr><tr><td>الدفاع ضد التنطيط عند صعود الكرة</td><td>☐</td><td>☐</td><td>☐</td></tr></tbody>
+      </table>
+      <h4 style="font-family:Cairo,sans-serif;color:var(--navy);font-size:16px;margin:26px 0 8px">أسئلة سريعة</h4>
+      <div class="qq" data-ex="يستغل المدافع مهاراته الحركية الدفاعية خلال قيام المهاجمين باستقبال الكرة أو تمريرها أو التصويب.">
+        <p>١. يستغل المدافع مهاراته الدفاعية خلال:</p>
+        <div class="opts"><button class="opt" data-ok="1">استقبال المهاجم للكرة أو تمريرها أو التصويب</button><button class="opt" data-ok="0">وقوفه في مكانه</button><button class="opt" data-ok="0">جري المهاجم فقط</button><button class="opt" data-ok="0">استراحة اللعب</button></div>
+        <div class="fb"></div>
+      </div>
+      <div class="qq" data-ex="يجب أن تكون الذراعان قريبة من بعضهما حتى نصعب مرور الكرة بينهما.">
+        <p>٢. في حائط الصد تكون الذراعان:</p>
+        <div class="opts"><button class="opt" data-ok="1">قريبتين من بعضهما</button><button class="opt" data-ok="0">متباعدتين لأقصى مدى</button><button class="opt" data-ok="0">أسفل الجسم</button><button class="opt" data-ok="0">خلف الظهر</button></div>
+        <div class="fb"></div>
+      </div>
+      <div class="qq" data-ex="يلاحظ المدافع الكرة وهي ترتد من الأرض وفي طريق صعودها إلى أعلى، وفي هذا التوقيت يضع يده بين يد اللاعب والكرة.">
+        <p>٣. الدفاع ضد التنطيط يكون عند:</p>
+        <div class="opts"><button class="opt" data-ok="1">صعود الكرة من الأرض</button><button class="opt" data-ok="0">نزول الكرة إلى الأرض</button><button class="opt" data-ok="0">وقوف المهاجم</button><button class="opt" data-ok="0">استلام الكرة</button></div>
+        <div class="fb"></div>
+      </div>
+      <a class="btn btn-navy" href="quiz-qat.html" style="margin-top:16px">الاختبار الإلكتروني — ٩ أسئلة</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <h4>منصة كرة اليد التعليمية</h4>
+      <p>مهارات كرة اليد باستراتيجية البنتاجرام — كلية علوم الرياضة، جامعة طنطا.</p>
+      <p>إعداد: أ.م.د ماجدة أبو اليزيد الغباشي</p>
+    </div>
+    <div>
+      <h4>روابط</h4>
+      <p><a href="skills.html">المهارات</a></p>
+      <p><a href="laws.html">قانون اللعبة</a></p>
+      <p><a href="quiz.html">الاختبار الإلكتروني</a></p>
+    </div>
+  </div>
+
+    <div class="credits">
+      <h4>مصادر الصور</h4>
+      <p>الصور الفوتوغرافية من ويكيميديا كومنز، وتُنشر وفق رخصتها:</p>
+      <ul>
+        <li>«Adnan Harmandic passing» — Michael Frey، رخصة CC BY-SA 3.0،
+          <a href="https://commons.wikimedia.org/wiki/File:Adnan_Harmandic_passing_DKB_Handball_Bundesliga_HSG_Wetzlar_vs_HSV_Hamburg_2014-02_08_005.jpg">رابط الصورة</a></li>
+        <li>«Team Handball Jumpshot 09 USA Nationals» — Ahodges7، رخصة CC BY-SA 3.0،
+          <a href="https://commons.wikimedia.org/wiki/File:Team_Handball_Jumpshot_09_USA_Nationals.JPG">رابط الصورة</a></li>
+        <li>«Handball golakeeper.ahcp.00» — Marciljoni، رخصة CC0 (ملك عام)،
+          <a href="https://commons.wikimedia.org/wiki/File:Handball_golakeeper.ahcp.00.jpg">رابط الصورة</a></li>
+        <li>«2024-02-22 Handball Bundesliga TVB Stuttgart - MT Melsungen» — Max Petershans، رخصة CC BY-SA 4.0،
+          <a href="https://commons.wikimedia.org/wiki/File:2024-02-22_Handball_Bundesliga_TVB_Stuttgart_-_MT_Melsungen_by_mroptimax-68.jpg">رابط الصورة</a></li>
+      </ul>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('.qq').forEach(function(box){{
+  var fb = box.querySelector('.fb');
+  box.querySelectorAll('.opt').forEach(function(btn){{
+    btn.addEventListener('click', function(){{
+      if (box.dataset.done) return;
+      box.dataset.done = '1';
+      var ok = btn.dataset.ok === '1';
+      box.querySelectorAll('.opt').forEach(function(b){{
+        b.disabled = true;
+        if (b.dataset.ok === '1') b.classList.add('correct');
+      }});
+      if (!ok) btn.classList.add('wrong');
+      fb.classList.add('show');
+      fb.style.color = ok ? '#1F7A5A' : '#A33B3B';
+      var correct = box.querySelector('.opt[data-ok="1"]').textContent;
+      fb.innerHTML = (ok ? '<b>إجابة صحيحة.</b> ' : '<b>غير صحيحة.</b> الإجابة الصحيحة: ' + correct + '. ') + box.dataset.ex;
+    }});
+  }});
+}});
+(function(){{
+  var slides=[].slice.call(document.querySelectorAll('.deck-slide'));
+  if(!slides.length) return;
+  var i=0, playing=true, timer=null, DUR=5500;
+  var cnt=document.getElementById('deckCount'), bar=document.getElementById('deckBar'), btn=document.getElementById('deckToggle');
+  function ar(n){{return String(n).replace(/[0-9]/g,function(d){{return '٠١٢٣٤٥٦٧٨٩'[d];}});}}
+  function show(k){{
+    i=(k+slides.length)%slides.length;
+    slides.forEach(function(s,n){{s.classList.toggle('on', n===i);}});
+    cnt.textContent=ar(i+1)+' / '+ar(slides.length);
+    bar.style.width=((i+1)/slides.length*100)+'%';
+  }}
+  function next(){{show(i+1);}}
+  function play(){{playing=true;btn.textContent='⏸ إيقاف';clearInterval(timer);timer=setInterval(next,DUR);}}
+  function pause(){{playing=false;btn.textContent='▶ تشغيل';clearInterval(timer);}}
+  btn.addEventListener('click',function(){{playing?pause():play();}});
+  document.getElementById('deckNext').addEventListener('click',function(){{next();if(playing){{clearInterval(timer);timer=setInterval(next,DUR);}}}});
+  document.getElementById('deckPrev').addEventListener('click',function(){{show(i-1);if(playing){{clearInterval(timer);timer=setInterval(next,DUR);}}}});
+  show(0); play();
+}})();
+</script>
+</body>
+</html>
